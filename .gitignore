@@ -18,3 +18,11 @@ node_modules/
 # Python test leftovers
 __pycache__/
 .pytest_cache/
+# Additional local Terraform files
+crash.log
+crash.*.log
+*.tfvars.local
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json

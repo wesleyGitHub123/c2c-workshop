@@ -1,7 +1,7 @@
 import Counter from "./Counter.jsx";
 
 // ==================== EDIT ME (Lab 1) ====================
-const NAME = "Juan dela Cruz";
+const NAME = "Lagura and Edep!";
 const COURSE = "BS Computer Engineering, NU Fairview";
 const BIO =
   "I build things from circuits to cloud. Today I deployed this page to AWS with Terraform.";
