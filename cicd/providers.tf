@@ -1,8 +1,4 @@
-# providers.tf — GIVEN (you don't need to change this file).
-#
-# This project sets up CI/CD once, from your laptop. Its own state stays on
-# your laptop (cicd/terraform.tfstate, never committed), so the pipeline can
-# never change or delete the role it logs in with.
+# providers.tf — AWS provider and shared configuration.
 
 terraform {
   required_version = ">= 1.10"
@@ -33,8 +29,9 @@ locals {
   prefix     = "c2c-${var.your_name}"
   account_id = data.aws_caller_identity.current.account_id
 
-  # Names of things the frontend and backend projects create. The deploy
-  # role (main.tf) may manage only these.
-  site_bucket  = "${local.prefix}-site-${local.account_id}"
+  # Handmade website bucket used for frontend deployments.
+  site_bucket = "c2c-lagura-edep-handmade-4821-023402484658-ap-southeast-2-an"
+
+  # Separate Terraform state bucket for frontend and backend.
   state_bucket = "${local.prefix}-tfstate-${local.account_id}"
 }
